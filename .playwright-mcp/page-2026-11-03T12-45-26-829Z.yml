@@ -1,0 +1,89 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e62]:
+        - application "Figma Design" [active] [ref=e70]
+        - status [ref=e71]: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press ⌘K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter ⌃⇧Question mark .
+        - status [ref=e73]
+        - generic:
+          - generic:
+            - generic:
+              - region "Comments on canvas":
+                - button "Create new comment"
+        - generic:
+          - region "Left sidebar":
+            - generic [ref=e74]:
+              - button "Main menu" [ref=e75]
+              - button "Expand UI for file named Portfolio Design (Community)" [ref=e76]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button "Portfolio Design (Community), file name": Portfolio Design (Community)
+                      - generic: File name
+        - generic [ref=e79]:
+          - button "Multiplayer tools" [ref=e85]
+          - button "12%, zoom and view options" [ref=e91]: 12%
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - button "Present" [ref=e95]
+              - button "Prototype view" [ref=e96]
+            - button "Share" [ref=e98]
+      - generic:
+        - generic:
+          - generic:
+            - region "Application toolbar":
+              - generic [ref=e99]:
+                - toolbar "Editor" [ref=e101]:
+                  - generic [ref=e103]:
+                    - generic:
+                      - generic [ref=e106]:
+                        - generic [ref=e107]:
+                          - button "Move" [ref=e108]
+                          - button "Hand tool" [pressed] [ref=e109]
+                          - button "Comment" [ref=e110]
+                        - group "Frame" [ref=e112]:
+                          - button "Frame" [ref=e113]
+                          - button "Region tools" [ref=e114]
+                        - group "Rectangle" [ref=e115]:
+                          - button "Rectangle" [ref=e116]
+                          - button "Shape tools" [ref=e117]
+                        - group "Pen" [ref=e118]:
+                          - button "Pen" [ref=e119]
+                          - button "Creation tools" [ref=e120]
+                        - button "Text" [ref=e121]
+                        - button "Actions" [ref=e122]
+                      - text: Request sent
+                  - radiogroup "Toolbelt Mode" [ref=e126]:
+                    - generic [ref=e128]:
+                      - generic [ref=e130]:
+                        - radio "Design" [checked] [ref=e131]
+                        - generic [ref=e135]: Design
+                      - generic [ref=e136]:
+                        - radio "Motion" [ref=e137]
+                        - generic [ref=e141]: Motion
+                      - generic [ref=e142]:
+                        - radio "Dev Mode" [ref=e143]
+                        - generic [ref=e147]: Dev Mode
+                - generic [ref=e148]:
+                  - generic [ref=e149]: Sign up to comment, edit, inspect and more.
+                  - generic [ref=e150]:
+                    - button "Sign up" [ref=e151]
+                    - button "Continue with Google" [ref=e154]:
+                      - generic: Continue
+    - region "Help/zoom toolbar" [ref=e29]:
+      - toolbar "Help/zoom toolbar" [ref=e31]:
+        - button "Help" [ref=e34]
+  - generic:
+    - status
+    - group [ref=e43]:
+      - alert [ref=e45]
+      - alert [ref=e47]
+    - region "Consent Manager" [ref=e49]:
+      - generic [ref=e50]:
+        - text: This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. We use our own cookies and some from third parties. Only essential cookies are turned on by default.
+        - link "Cookies settings" [ref=e51]:
+          - /url: /consent-preferences/
+      - generic [ref=e52]:
+        - button "Do not allow cookies" [ref=e53]
+        - button "Allow all cookies" [ref=e54]
+      - button "Dismiss" [ref=e56]

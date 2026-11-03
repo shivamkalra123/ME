@@ -1,0 +1,7 @@
+[   21424ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:1089
+[  683772ms] [WARNING] WebGL: CONTEXT_LOST_WEBGL: loseContext: context lost @ http://127.0.0.1:5173/#projects:0
+[  683772ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=45ad7d20:1077
+[  684785ms] [LOG] THREE.WebGLRenderer: Context Restored. @ http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=45ad7d20:1077
+[ 1357726ms] [WARNING] WebGL: CONTEXT_LOST_WEBGL: loseContext: context lost @ http://127.0.0.1:5173/#projects:0
+[ 1357726ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=45ad7d20:1077
+[ 1358734ms] [LOG] THREE.WebGLRenderer: Context Restored. @ http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=45ad7d20:1077

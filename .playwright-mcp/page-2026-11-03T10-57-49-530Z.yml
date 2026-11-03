@@ -1,0 +1,99 @@
+- generic [ref=f12e1]:
+  - link "Skip to content" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f12e4]:
+    - banner [ref=f12e5]:
+      - link "shivam-kalra" [ref=f12e6] [cursor=pointer]:
+        - /url: "#hello"
+      - navigation "Portfolio pages" [ref=f12e24]:
+        - link "_hello" [ref=f12e25] [cursor=pointer]:
+          - /url: "#hello"
+        - link "_about-me" [ref=f12e26] [cursor=pointer]:
+          - /url: "#about-me"
+        - link "_projects" [ref=f12e27] [cursor=pointer]:
+          - /url: "#projects"
+        - link "_contact-me" [active] [ref=f12e28] [cursor=pointer]:
+          - /url: "#contact-me"
+    - main [ref=f12e9]:
+      - generic "_contact-me" [ref=f12e285]:
+        - generic [ref=f12e286]:
+          - complementary [ref=f12e287]:
+            - generic [ref=f12e288]:
+              - generic [ref=f12e289]: ▾
+              - generic [ref=f12e290]: contacts
+            - paragraph [ref=f12e291]: professional email to add
+            - paragraph [ref=f12e295]: contact number to add
+            - generic [ref=f12e298]:
+              - generic [ref=f12e299]: ▾
+              - generic [ref=f12e300]: find-me-also-in
+            - generic [ref=f12e301]:
+              - generic [ref=f12e302]: ↗ LinkedIn // link to add
+              - generic [ref=f12e303]: ↗ GitHub // link to add
+          - region "Contact form and message preview" [ref=f12e304]:
+            - generic [ref=f12e305]:
+              - generic [ref=f12e306]: contact
+              - generic [ref=f12e307]:
+                - generic [ref=f12e308]: _contact-me
+                - button "Close current file" [ref=f12e309]: ×
+            - generic [ref=f12e310]:
+              - generic [ref=f12e311]:
+                - generic [ref=f12e312]:
+                  - text: "_name:"
+                  - textbox "_name:" [ref=f12e313]:
+                    - /placeholder: Your name
+                - generic [ref=f12e314]:
+                  - text: "_email:"
+                  - textbox "_email:" [ref=f12e315]:
+                    - /placeholder: you@example.com
+                - generic [ref=f12e316]:
+                  - text: "_subject:"
+                  - textbox "_subject:" [ref=f12e317]:
+                    - /placeholder: How can I help?
+                - generic [ref=f12e318]:
+                  - text: "_message:"
+                  - textbox "_message:" [ref=f12e319]:
+                    - /placeholder: your message here...
+                - button "submit-message" [ref=f12e320] [cursor=pointer]
+              - complementary [ref=f12e324]:
+                - generic [ref=f12e325]:
+                  - generic [ref=f12e326]: "01"
+                  - code [ref=f12e327]: "const message = {"
+                - generic [ref=f12e328]:
+                  - generic [ref=f12e329]: "02"
+                  - code [ref=f12e330]:
+                    - text: "name:"
+                    - generic [ref=f12e331]: "\"Your name\""
+                    - text: ","
+                - generic [ref=f12e332]:
+                  - generic [ref=f12e333]: "03"
+                  - code [ref=f12e334]:
+                    - text: "email:"
+                    - generic [ref=f12e335]: "\"you@example.com\""
+                    - text: ","
+                - generic [ref=f12e336]:
+                  - generic [ref=f12e337]: "04"
+                  - code [ref=f12e338]:
+                    - text: "subject:"
+                    - generic [ref=f12e339]: "\"Subject\""
+                    - text: ","
+                - generic [ref=f12e340]:
+                  - generic [ref=f12e341]: "05"
+                  - code [ref=f12e342]:
+                    - text: "message:"
+                    - generic [ref=f12e343]: "\"...\""
+                - generic [ref=f12e344]:
+                  - generic [ref=f12e345]: "06"
+                  - code [ref=f12e346]: "};"
+                - generic [ref=f12e347]:
+                  - generic [ref=f12e348]: "08"
+                  - code [ref=f12e349]: await send(message);
+                - paragraph [ref=f12e350]: // your message preview — not sent until submitted
+                - paragraph [ref=f12e351]: "endpoint: not configured"
+    - contentinfo [ref=f12e19]:
+      - generic [ref=f12e20]:
+        - generic [ref=f12e21]: "find me in:"
+        - generic "X link to add" [ref=f12e22]
+        - generic "LinkedIn link to add" [ref=f12e23]
+      - generic [ref=f12e140]:
+        - generic [ref=f12e141]: "@github-username"
+        - generic "GitHub link to add" [ref=f12e142]

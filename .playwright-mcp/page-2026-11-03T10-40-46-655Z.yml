@@ -1,0 +1,236 @@
+- generic [ref=f4e2]:
+  - banner [ref=f4e3]:
+    - link "Shivam Kalra, home" [ref=f4e4] [cursor=pointer]:
+      - /url: "#home"
+      - text: SHIVAM.
+    - button "Close navigation" [expanded] [active] [ref=f4e232]
+    - navigation "Main navigation" [ref=f4e236]:
+      - link "About" [ref=f4e237] [cursor=pointer]:
+        - /url: "#about"
+      - link "Experience" [ref=f4e238] [cursor=pointer]:
+        - /url: "#experience"
+      - link "Projects" [ref=f4e239] [cursor=pointer]:
+        - /url: "#projects"
+      - link "Skills" [ref=f4e240] [cursor=pointer]:
+        - /url: "#skills"
+      - link "Contact" [ref=f4e241] [cursor=pointer]:
+        - /url: "#contact"
+      - link "Resume" [ref=f4e242] [cursor=pointer]:
+        - /url: "#resume"
+  - main [ref=f4e7]:
+    - generic [ref=f4e8]:
+      - generic [ref=f4e9]:
+        - generic [ref=f4e10]: SHIVAM KALRA · PERSONAL PORTFOLIO
+        - generic [ref=f4e11]: BUSINESS / CREATIVITY / TECHNOLOGY
+      - generic [ref=f4e12]:
+        - generic [ref=f4e13]:
+          - paragraph [ref=f4e14]: A multidisciplinary point of view
+          - heading "Business mindset. Creative thinking. Technology driven." [level=1] [ref=f4e15]:
+            - generic [ref=f4e16]: Business mindset.
+            - generic [ref=f4e17]: Creative thinking.
+            - generic [ref=f4e18]: Technology driven.
+          - paragraph [ref=f4e19]: I work at the intersection of business, marketing and technology, transforming ideas into meaningful digital experiences.
+          - generic [ref=f4e20]:
+            - link "Explore my work" [ref=f4e21] [cursor=pointer]:
+              - /url: "#projects"
+            - link "Let’s connect" [ref=f4e24] [cursor=pointer]:
+              - /url: "#contact"
+        - generic "Business, creativity, and technology connected in an editorial diagram" [ref=f4e28]:
+          - generic [ref=f4e29]:
+            - text: A connected wayof thinking
+            - generic [ref=f4e30]: 01—03
+          - generic [ref=f4e34]:
+            - generic [ref=f4e35]: IDEA
+            - generic [ref=f4e36]: ↗
+          - generic [ref=f4e37]: BUSINESS 01
+          - generic [ref=f4e38]: CREATIVITY 02
+          - generic [ref=f4e39]: TECHNOLOGY 03
+          - generic [ref=f4e40]: CURIOSITY → CLARITY → IMPACT
+      - generic [ref=f4e41]:
+        - generic [ref=f4e42]: WHERE BUSINESS MEETS CREATIVITY AND TECHNOLOGY.
+        - link "Scroll to about section" [ref=f4e43] [cursor=pointer]:
+          - /url: "#about"
+          - text: SCROLL TO EXPLORE
+          - generic [ref=f4e44]: ↓
+    - generic [ref=f4e45]:
+      - generic [ref=f4e46]:
+        - generic [ref=f4e47]: "01"
+        - generic [ref=f4e48]: A LITTLE ABOUT ME
+      - generic [ref=f4e49]:
+        - heading [level=2] [ref=f4e51]:
+          - text: Curious by nature.
+          - emphasis [ref=f4e52]: Connected by design.
+        - generic [ref=f4e53]:
+          - paragraph [ref=f4e54]: I’m interested in how business, marketing and technology can come together to make useful ideas real.
+          - paragraph [ref=f4e55]: My interests span strategic and analytical thinking, digital innovation and entrepreneurship, alongside creative experiences such as theatre and case competitions. This portfolio is a place to bring those threads together through work, ideas and learning.
+          - paragraph [ref=f4e56]: Personal details and examples can be refined as projects and experience are added.
+      - generic [aria-hidden]: THINKACROSSDISCIPLINES
+    - generic [ref=f4e57]:
+      - generic [ref=f4e58]:
+        - generic [ref=f4e59]: "02"
+        - generic [ref=f4e60]: EXPERIENCE
+      - generic [ref=f4e61]:
+        - heading "Work, in progress." [level=2] [ref=f4e62]
+        - paragraph [ref=f4e63]: Career details are intentionally left open until confirmed.
+      - generic [ref=f4e64]:
+        - generic [ref=f4e65]: 01—
+        - generic [ref=f4e66]:
+          - heading "Add an organisation or experience" [level=3] [ref=f4e67]
+          - paragraph [ref=f4e68]: Include title, dates, responsibilities, contributions and skills developed.
+        - generic [ref=f4e69]: +
+      - generic [ref=f4e70]:
+        - generic [ref=f4e71]: 02—
+        - generic [ref=f4e72]:
+          - heading "Add another milestone" [level=3] [ref=f4e73]
+          - paragraph [ref=f4e74]: Internships, volunteering, case teams and creative work can all belong here.
+        - generic [ref=f4e75]: +
+    - generic [ref=f4e76]:
+      - generic [ref=f4e77]:
+        - generic [ref=f4e78]: "03"
+        - generic [ref=f4e79]: SELECTED PROJECTS
+      - generic [ref=f4e80]:
+        - heading [level=2] [ref=f4e81]:
+          - text: Ideas made
+          - emphasis [ref=f4e82]: tangible.
+        - paragraph [ref=f4e83]: Project stories are editable placeholders until roles, execution and results are verified.
+      - generic [ref=f4e84]:
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]:
+            - generic [ref=f4e87]: 01 / CASE STUDY
+            - generic [ref=f4e91]: CB
+          - generic [ref=f4e96]:
+            - generic [ref=f4e97]:
+              - text: Marketing · Brand positioning
+              - heading "ChattyBao" [level=3] [ref=f4e98]
+            - generic [ref=f4e99]: ↗
+          - paragraph [ref=f4e100]: Add the brief, your role, strategy, execution and any verified outcomes.
+        - generic [ref=f4e101]:
+          - generic [ref=f4e102]:
+            - generic [ref=f4e103]: 02 / CASE STUDY
+            - generic [ref=f4e105]: M
+          - generic [ref=f4e111]:
+            - generic [ref=f4e112]:
+              - text: Brand strategy · Marketing
+              - heading "Mercatique" [level=3] [ref=f4e113]
+            - generic [ref=f4e114]: ↗
+          - paragraph [ref=f4e115]: Add project context, contribution, deliverables and supporting visuals.
+        - generic [ref=f4e116]:
+          - generic [ref=f4e117]:
+            - generic [ref=f4e118]: 03 / CASE STUDY
+            - generic [ref=f4e121]: IDEA → WORK
+          - generic [ref=f4e126]:
+            - generic [ref=f4e127]:
+              - text: Business · Technology
+              - heading "Case studies & digital work" [level=3] [ref=f4e128]
+            - generic [ref=f4e129]: ↗
+          - paragraph [ref=f4e130]: Add confirmed case competitions, technical projects or other work here.
+    - generic [ref=f4e131]:
+      - generic [ref=f4e132]:
+        - generic [ref=f4e133]: "04"
+        - generic [ref=f4e134]: SKILLS & EXPERTISE
+      - generic [ref=f4e135]:
+        - heading [level=2] [ref=f4e136]:
+          - text: Many lenses.
+          - emphasis [ref=f4e137]: One curious mind.
+        - paragraph [ref=f4e138]: Topics below come from the brief and are starting points to confirm against actual experience.
+      - generic [ref=f4e139]:
+        - generic [ref=f4e140]:
+          - generic [ref=f4e141]: "01"
+          - heading "Business" [level=3] [ref=f4e142]
+          - list [ref=f4e143]:
+            - listitem [ref=f4e144]: Strategy
+            - listitem [ref=f4e145]: Market research
+            - listitem [ref=f4e146]: Competitive analysis
+            - listitem [ref=f4e147]: Product thinking
+        - generic [ref=f4e148]:
+          - generic [ref=f4e149]: "02"
+          - heading "Marketing" [level=3] [ref=f4e150]
+          - list [ref=f4e151]:
+            - listitem [ref=f4e152]: Brand strategy
+            - listitem [ref=f4e153]: Content
+            - listitem [ref=f4e154]: Social media
+            - listitem [ref=f4e155]: Campaigns
+        - generic [ref=f4e156]:
+          - generic [ref=f4e157]: "03"
+          - heading "Technology" [level=3] [ref=f4e158]
+          - list [ref=f4e159]:
+            - listitem [ref=f4e160]: Software development
+            - listitem [ref=f4e161]: Web technologies
+            - listitem [ref=f4e162]: AI tools
+            - listitem [ref=f4e163]: Cloud
+        - generic [ref=f4e164]:
+          - generic [ref=f4e165]: "04"
+          - heading "Creative" [level=3] [ref=f4e166]
+          - list [ref=f4e167]:
+            - listitem [ref=f4e168]: Storytelling
+            - listitem [ref=f4e169]: Theatre
+            - listitem [ref=f4e170]: Communication
+            - listitem [ref=f4e171]: Ideation
+    - generic [ref=f4e172]:
+      - generic [ref=f4e173]:
+        - generic [ref=f4e174]: "05"
+        - generic [ref=f4e175]: MILESTONES
+      - generic [ref=f4e176]:
+        - heading [level=2] [ref=f4e177]:
+          - text: Good work
+          - emphasis [ref=f4e178]: leaves a mark.
+        - generic [ref=f4e179]:
+          - paragraph [ref=f4e180]: Add verified certifications, case competitions, academic achievements, professional milestones and creative experiences.
+          - link "Have something to share?" [ref=f4e181] [cursor=pointer]:
+            - /url: "#contact"
+      - generic [ref=f4e185]:
+        - generic [ref=f4e186]: LEARNING
+        - generic [ref=f4e187]: BUILDING
+        - generic [ref=f4e188]: PERFORMING
+        - generic [ref=f4e189]: GROWING
+    - generic [ref=f4e190]:
+      - generic [ref=f4e191]:
+        - generic [ref=f4e192]:
+          - generic [ref=f4e193]: "06"
+          - generic [ref=f4e194]: RESUME
+        - heading [level=2] [ref=f4e195]:
+          - text: A fuller view,
+          - emphasis [ref=f4e196]: on one page.
+      - generic [ref=f4e197]:
+        - paragraph [ref=f4e198]:
+          - text: Add the final resume PDF at
+          - code [ref=f4e199]: public/resume.pdf
+          - text: to enable the download.
+        - generic [ref=f4e200]: Resume PDF
+        - generic [ref=f4e203]: PDF NOT ADDED YET
+    - generic [ref=f4e204]:
+      - generic [ref=f4e205]:
+        - generic [ref=f4e206]: "07"
+        - generic [ref=f4e207]: CONTACT
+      - generic [ref=f4e208]:
+        - generic [ref=f4e209]:
+          - heading [level=2] [ref=f4e210]:
+            - text: Have an interesting idea?
+            - emphasis [ref=f4e211]: Let’s build something meaningful.
+          - paragraph [ref=f4e212]: For collaborations, conversations or a good new challenge.
+          - generic [ref=f4e213]: Professional email and profile links to add
+          - generic [ref=f4e214]: Connect a submission endpoint with VITE_CONTACT_ENDPOINT to receive form messages.
+        - generic [ref=f4e215]:
+          - generic [ref=f4e216]:
+            - text: Name
+            - textbox "Name" [ref=f4e217]:
+              - /placeholder: Your name
+          - generic [ref=f4e218]:
+            - text: Email
+            - textbox "Email" [ref=f4e219]:
+              - /placeholder: you@example.com
+          - generic [ref=f4e220]:
+            - text: Subject
+            - textbox "Subject" [ref=f4e221]:
+              - /placeholder: What’s on your mind?
+          - generic [ref=f4e222]:
+            - text: Message
+            - textbox "Message" [ref=f4e223]:
+              - /placeholder: Tell me a little about it…
+          - button "Send a message" [ref=f4e224] [cursor=pointer]
+  - contentinfo [ref=f4e228]:
+    - link "SHIVAM." [ref=f4e229] [cursor=pointer]:
+      - /url: "#home"
+    - generic [ref=f4e230]: WHERE BUSINESS MEETS CREATIVITY AND TECHNOLOGY.
+    - link "BACK TO TOP ↑" [ref=f4e231] [cursor=pointer]:
+      - /url: "#home"

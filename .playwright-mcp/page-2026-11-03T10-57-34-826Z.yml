@@ -1,0 +1,136 @@
+- generic [ref=f12e1]:
+  - link "Skip to content" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f12e4]:
+    - banner [ref=f12e5]:
+      - link "shivam-kalra" [ref=f12e6] [cursor=pointer]:
+        - /url: "#hello"
+      - navigation "Portfolio pages" [ref=f12e24]:
+        - link "_hello" [ref=f12e25] [cursor=pointer]:
+          - /url: "#hello"
+        - link "_about-me" [ref=f12e26] [cursor=pointer]:
+          - /url: "#about-me"
+        - link "_projects" [active] [ref=f12e27] [cursor=pointer]:
+          - /url: "#projects"
+        - link "_contact-me" [ref=f12e28] [cursor=pointer]:
+          - /url: "#contact-me"
+    - main [ref=f12e9]:
+      - generic "_projects" [ref=f12e143]:
+        - generic [ref=f12e144]:
+          - complementary [ref=f12e145]:
+            - generic [ref=f12e146]:
+              - generic [ref=f12e147]: ▾
+              - generic [ref=f12e148]: technical-focus
+            - list [ref=f12e149]:
+              - listitem [ref=f12e150]:
+                - generic [ref=f12e151]: ✓
+                - generic [ref=f12e152]: Cloud infrastructure
+              - listitem [ref=f12e153]:
+                - generic [ref=f12e154]: ✓
+                - generic [ref=f12e155]: GitHub Enterprise
+              - listitem [ref=f12e156]:
+                - generic [ref=f12e157]: ✓
+                - generic [ref=f12e158]: GitHub Actions
+              - listitem [ref=f12e159]:
+                - generic [ref=f12e160]: ✓
+                - generic [ref=f12e161]: CI/CD pipelines
+              - listitem [ref=f12e162]:
+                - generic [ref=f12e164]: AWS
+              - listitem [ref=f12e165]:
+                - generic [ref=f12e167]: Automation
+              - listitem [ref=f12e168]:
+                - generic [ref=f12e170]: Docker
+              - listitem [ref=f12e171]:
+                - generic [ref=f12e173]: Terraform
+              - listitem [ref=f12e174]:
+                - generic [ref=f12e176]: SAML / SCIM
+            - paragraph [ref=f12e177]: // focus areas from// the portfolio brief
+          - region [ref=f12e178]:
+            - generic [ref=f12e179]:
+              - generic [ref=f12e180]: projects
+              - generic [ref=f12e181]:
+                - generic [ref=f12e182]: case-studies
+                - button "Close current file" [ref=f12e183]: ×
+            - generic [ref=f12e184]:
+              - generic [ref=f12e185]:
+                - generic [ref=f12e186]:
+                  - paragraph [ref=f12e187]: // selected work
+                  - heading "Potential case studies" [level=1] [ref=f12e188]
+                - generic [ref=f12e189]: 04 candidates
+              - generic [ref=f12e190]:
+                - article [ref=f12e191]:
+                  - generic [aria-hidden] [ref=f12e192]:
+                    - generic [ref=f12e193]: CASE // 01
+                    - generic [ref=f12e194]:
+                      - generic [ref=f12e195]: infrastructure.tf
+                      - generic [ref=f12e200]:
+                        - text: resource
+                        - emphasis [ref=f12e201]: "\"aws_vpc\""
+                        - text: cidr_block =
+                        - emphasis [ref=f12e202]: "\"10.0.0.0/16\""
+                        - text: enable_dns =
+                        - strong [ref=f12e203]: "true"
+                        - text: plan
+                        - emphasis [ref=f12e204]: → apply
+                  - generic [ref=f12e206]:
+                    - generic [ref=f12e207]:
+                      - generic [ref=f12e208]: GitHub Enterprise / Migration
+                      - heading "GitHub Enterprise Server upgrades" [level=2] [ref=f12e209]
+                    - button "View GitHub Enterprise Server upgrades case study" [ref=f12e210] [cursor=pointer]:
+                      - text: view-case
+                      - generic [ref=f12e211]: ↗
+                  - paragraph [ref=f12e212]: Potential case study. Add the environment, upgrade path, role, and verified outcome.
+                - article [ref=f12e213]:
+                  - generic [aria-hidden] [ref=f12e214]:
+                    - generic [ref=f12e215]: CASE // 02
+                    - generic [ref=f12e216]: workflow.yml
+                  - generic [ref=f12e231]:
+                    - generic [ref=f12e232]:
+                      - generic [ref=f12e233]: CI/CD / Automation
+                      - heading "GitHub Actions automation" [level=2] [ref=f12e234]
+                    - button "View GitHub Actions automation case study" [ref=f12e235] [cursor=pointer]:
+                      - text: view-case
+                      - generic [ref=f12e236]: ↗
+                  - paragraph [ref=f12e237]: Potential case study. Add the workflow problem, implementation, and verified outcome.
+                - article [ref=f12e238]:
+                  - generic [aria-hidden] [ref=f12e239]:
+                    - generic [ref=f12e240]: CASE // 03
+                    - generic [ref=f12e241]:
+                      - generic [ref=f12e242]: infrastructure.tf
+                      - generic [ref=f12e247]:
+                        - text: resource
+                        - emphasis [ref=f12e248]: "\"aws_vpc\""
+                        - text: cidr_block =
+                        - emphasis [ref=f12e249]: "\"10.0.0.0/16\""
+                        - text: enable_dns =
+                        - strong [ref=f12e250]: "true"
+                        - text: plan
+                        - emphasis [ref=f12e251]: → apply
+                  - generic [ref=f12e253]:
+                    - generic [ref=f12e254]:
+                      - generic [ref=f12e255]: Cloud / Containers
+                      - heading "AWS & Docker deployments" [level=2] [ref=f12e256]
+                    - button "View AWS & Docker deployments case study" [ref=f12e257] [cursor=pointer]:
+                      - text: view-case
+                      - generic [ref=f12e258]: ↗
+                  - paragraph [ref=f12e259]: Potential case study. Add the deployment architecture and confirmed contribution.
+                - article [ref=f12e260]:
+                  - generic [aria-hidden] [ref=f12e261]:
+                    - generic [ref=f12e262]: CASE // 04
+                    - generic [ref=f12e263]: workflow.yml
+                  - generic [ref=f12e278]:
+                    - generic [ref=f12e279]:
+                      - generic [ref=f12e280]: Infrastructure / Identity
+                      - heading "Terraform & identity integrations" [level=2] [ref=f12e281]
+                    - button "View Terraform & identity integrations case study" [ref=f12e282] [cursor=pointer]:
+                      - text: view-case
+                      - generic [ref=f12e283]: ↗
+                  - paragraph [ref=f12e284]: Potential case study. Add scope, SAML or SCIM details, and verified results.
+    - contentinfo [ref=f12e19]:
+      - generic [ref=f12e20]:
+        - generic [ref=f12e21]: "find me in:"
+        - generic "X link to add" [ref=f12e22]
+        - generic "LinkedIn link to add" [ref=f12e23]
+      - generic [ref=f12e140]:
+        - generic [ref=f12e141]: "@github-username"
+        - generic "GitHub link to add" [ref=f12e142]

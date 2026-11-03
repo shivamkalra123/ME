@@ -1,0 +1,169 @@
+- generic [active] [ref=f4e1]:
+  - link "Skip to content" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f4e4]:
+    - banner [ref=f4e5]:
+      - link "Shivam Kalra home" [ref=f4e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=f4e7]: SK
+      - navigation "Main navigation" [ref=f4e9]:
+        - link "About" [ref=f4e10] [cursor=pointer]:
+          - /url: "#about"
+        - link "Expertise" [ref=f4e11] [cursor=pointer]:
+          - /url: "#focus"
+        - link "Projects" [ref=f4e12] [cursor=pointer]:
+          - /url: "#projects"
+      - link "Let’s connect" [ref=f4e13] [cursor=pointer]:
+        - /url: "#contact"
+    - main [ref=f4e17]:
+      - generic [ref=f4e18]:
+        - generic [ref=f4e19]:
+          - paragraph [ref=f4e20]: DEVOPS ENGINEER · INDIA
+          - heading "Hi, I’m Shivam Kalra" [level=1] [ref=f4e22]: Hi, I’mShivam Kalra
+          - paragraph [ref=f4e23]: I build the systemsbehind the software.
+          - paragraph [ref=f4e24]: Cloud infrastructure, delivery automation, and platforms that help teams move with confidence.
+          - generic [ref=f4e25]:
+            - link "Explore my work" [ref=f4e26] [cursor=pointer]:
+              - /url: "#projects"
+            - link "A little about me" [ref=f4e29] [cursor=pointer]:
+              - /url: "#about"
+        - generic "Interactive 3D cloud infrastructure illustration" [ref=f4e32]:
+          - generic [ref=f4e38]: all systems operational
+          - generic [ref=f4e40]:
+            - generic [ref=f4e41]: deployments
+            - generic [ref=f4e42]: automated ↗
+        - link "SCROLL TO EXPLORE" [ref=f4e43] [cursor=pointer]:
+          - /url: "#about"
+      - generic [ref=f4e47]:
+        - generic [ref=f4e48]:
+          - generic [ref=f4e49]: "01"
+          - text: A LITTLE ABOUT ME
+        - generic [ref=f4e51]:
+          - heading [level=2] [ref=f4e52]:
+            - text: Making complexsystems feel
+            - emphasis [ref=f4e53]: simple.
+          - generic [ref=f4e54]:
+            - paragraph [ref=f4e55]: I’m a DevOps Engineer focused on connecting cloud infrastructure, software delivery, and the people behind them.
+            - paragraph [ref=f4e56]: My work spans AWS, GitHub Enterprise, CI/CD, containers, Terraform, and identity integrations. I care about clear systems, thoughtful automation, and the small operational details that make a platform dependable.
+            - link "What I work with" [ref=f4e57] [cursor=pointer]:
+              - /url: "#focus"
+      - generic [ref=f4e60]:
+        - generic [ref=f4e61]:
+          - generic [ref=f4e62]: "02"
+          - text: WHERE I ADD VALUE
+        - generic [ref=f4e64]:
+          - heading "Work experience" [level=2] [ref=f4e65]
+          - paragraph [ref=f4e66]: Areas I work across, from cloud foundations to the developer workflow.
+        - generic [ref=f4e67]:
+          - article [ref=f4e68]:
+            - generic [ref=f4e69]: "01"
+            - heading "Cloud infrastructure" [level=3] [ref=f4e74]
+            - paragraph [ref=f4e75]: Cloud environments designed to stay resilient, observable, and easy to operate.
+          - article [ref=f4e77]:
+            - generic [ref=f4e78]: "02"
+            - heading "CI/CD & automation" [level=3] [ref=f4e85]
+            - paragraph [ref=f4e86]: Repeatable delivery workflows that take friction out of shipping software.
+          - article [ref=f4e88]:
+            - generic [ref=f4e89]: "03"
+            - heading "Containers & platforms" [level=3] [ref=f4e96]
+            - paragraph [ref=f4e97]: Practical container and platform foundations for teams and services.
+          - article [ref=f4e99]:
+            - generic [ref=f4e100]: "04"
+            - heading "Identity & access" [level=3] [ref=f4e106]
+            - paragraph [ref=f4e107]: Enterprise identity integrations with SAML, SCIM, and GitHub.
+      - generic [ref=f4e109]:
+        - paragraph [ref=f4e110]: THE TOOLS BEHIND THE WORK
+        - heading "Good infrastructure is a team effort." [level=2] [ref=f4e111]
+        - paragraph [ref=f4e112]: A practical toolkit for building, shipping, and operating software.
+        - 'generic "Technologies: AWS, Terraform, Docker, GitHub Actions, GitHub Enterprise, SAML, SCIM, Linux" [ref=f4e113]':
+          - generic [ref=f4e116]: DEVOPS
+          - generic [ref=f4e128]: AWS
+          - generic [ref=f4e129]: Terraform
+          - generic [ref=f4e130]: Docker
+          - generic [ref=f4e131]: GitHub Actions
+          - generic [ref=f4e132]: GitHub Enterprise
+          - generic [ref=f4e133]: SAML
+          - generic [ref=f4e134]: SCIM
+          - generic [ref=f4e135]: Linux
+      - generic [ref=f4e136]:
+        - generic [ref=f4e137]:
+          - generic [ref=f4e138]: "03"
+          - text: SELECTED WORK
+        - generic [ref=f4e140]:
+          - heading "Things I work on" [level=2] [ref=f4e141]
+          - paragraph [ref=f4e142]: Platforms, automation, and infrastructure in practice.
+        - generic [ref=f4e143]:
+          - article [ref=f4e144]:
+            - generic [aria-hidden] [ref=f4e145]:
+              - generic [ref=f4e147]: platform status · operational
+              - generic [ref=f4e156]: INFRASTRUCTURE / PLATFORM
+            - generic [ref=f4e157]:
+              - paragraph [ref=f4e158]:
+                - generic [ref=f4e159]: "01"
+                - text: PLATFORM ENGINEERING
+              - heading "GitHub Enterprise" [level=3] [ref=f4e160]
+              - paragraph [ref=f4e161]: Platform operations, upgrade planning, and integrations across the GitHub Enterprise ecosystem.
+              - generic [ref=f4e162]:
+                - generic [ref=f4e163]: GitHub Enterprise
+                - generic [ref=f4e164]: SAML / SCIM
+              - link "Let’s talk about it" [ref=f4e165] [cursor=pointer]:
+                - /url: "#contact"
+          - article [ref=f4e169]:
+            - generic [ref=f4e199]: INFRASTRUCTURE / PIPELINE
+            - generic [ref=f4e200]:
+              - paragraph [ref=f4e201]:
+                - generic [ref=f4e202]: "02"
+                - text: DELIVERY AUTOMATION
+              - heading "CI/CD pipelines" [level=3] [ref=f4e203]
+              - paragraph [ref=f4e204]: Workflow automation with GitHub Actions, designed around clear, repeatable delivery steps.
+              - generic [ref=f4e205]:
+                - generic [ref=f4e206]: GitHub Actions
+                - generic [ref=f4e207]: CI/CD
+              - link "Let’s talk about it" [ref=f4e208] [cursor=pointer]:
+                - /url: "#contact"
+          - article [ref=f4e212]:
+            - generic [ref=f4e234]: INFRASTRUCTURE / CLOUD
+            - generic [ref=f4e235]:
+              - paragraph [ref=f4e236]:
+                - generic [ref=f4e237]: "03"
+                - text: CLOUD & CONTAINERS
+              - heading "AWS and Docker" [level=3] [ref=f4e238]
+              - paragraph [ref=f4e239]: Cloud deployment foundations that bring infrastructure and application packaging together.
+              - generic [ref=f4e240]:
+                - generic [ref=f4e241]: AWS
+                - generic [ref=f4e242]: Docker
+              - link "Let’s talk about it" [ref=f4e243] [cursor=pointer]:
+                - /url: "#contact"
+          - article [ref=f4e247]:
+            - generic [aria-hidden] [ref=f4e248]:
+              - generic [ref=f4e250]: T
+              - generic [ref=f4e255]: INFRASTRUCTURE / TERRAFORM
+            - generic [ref=f4e256]:
+              - paragraph [ref=f4e257]:
+                - generic [ref=f4e258]: "04"
+                - text: INFRASTRUCTURE AS CODE
+              - heading "Terraform" [level=3] [ref=f4e259]
+              - paragraph [ref=f4e260]: Infrastructure managed as code to make environments more consistent and maintainable.
+              - generic [ref=f4e261]:
+                - generic [ref=f4e262]: Terraform
+                - generic [ref=f4e263]: Automation
+              - link "Let’s talk about it" [ref=f4e264] [cursor=pointer]:
+                - /url: "#contact"
+      - generic [ref=f4e268]:
+        - generic [ref=f4e269]:
+          - generic [ref=f4e270]: "04"
+          - text: GET IN TOUCH
+        - paragraph [ref=f4e272]: HAVE A PLATFORM CHALLENGE?
+        - heading [level=2] [ref=f4e273]:
+          - text: Let’s build something
+          - emphasis [ref=f4e274]: reliable.
+        - paragraph [ref=f4e275]: Interested in DevOps, cloud infrastructure, or making delivery smoother? I’d be glad to connect.
+        - link "Start a conversation" [ref=f4e276] [cursor=pointer]:
+          - /url: mailto:hello@shivamkalra.dev
+        - generic [ref=f4e280]: Replace with your preferred contact email
+    - contentinfo [ref=f4e281]:
+      - link "SK" [ref=f4e282] [cursor=pointer]:
+        - /url: "#top"
+      - paragraph [ref=f4e285]: Designed with care · Built for reliability
+      - link "Back to top ↑" [ref=f4e286] [cursor=pointer]:
+        - /url: "#top"
