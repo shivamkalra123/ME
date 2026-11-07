@@ -15,10 +15,9 @@ const focusCards = [
 const tools = ['AWS', 'Terraform', 'Docker', 'GitHub Actions', 'GitHub Enterprise', 'SAML', 'SCIM', 'Linux'];
 
 const projects = [
-  { id: 'github-platform', number: '01', eyebrow: 'PLATFORM ENGINEERING', title: 'GitHub Enterprise', text: 'Platform operations, upgrade planning, and integrations across the GitHub Enterprise ecosystem.', chips: ['GitHub Enterprise', 'SAML / SCIM'], art: 'platform' },
-  { id: 'delivery-pipelines', number: '02', eyebrow: 'DELIVERY AUTOMATION', title: 'CI/CD pipelines', text: 'Workflow automation with GitHub Actions, designed around clear, repeatable delivery steps.', chips: ['GitHub Actions', 'CI/CD'], art: 'pipeline' },
-  { id: 'cloud-foundations', number: '03', eyebrow: 'CLOUD & CONTAINERS', title: 'AWS and Docker', text: 'Cloud deployment foundations that bring infrastructure and application packaging together.', chips: ['AWS', 'Docker'], art: 'cloud' },
-  { id: 'infrastructure-code', number: '04', eyebrow: 'INFRASTRUCTURE AS CODE', title: 'Terraform', text: 'Infrastructure managed as code to make environments more consistent and maintainable.', chips: ['Terraform', 'Automation'], art: 'terraform' },
+  { id: 'local-kubernetes-platform', number: '01', eyebrow: 'KUBERNETES DELIVERY', title: 'Local Kubernetes platform', text: 'A web app and Orders API deployed to Kind with Docker and Helm. Kubernetes runs two API pods behind a Service, with health checks, safe container settings, and rolling updates.', chips: ['Docker', 'Kind', 'Helm', 'Kubernetes'], art: 'platform' },
+  { id: 'observability-slo-stack', number: '02', eyebrow: 'OBSERVABILITY & RELIABILITY', title: 'Observability and SLO stack', text: 'A local operations stack that collects API metrics with Prometheus, provisions Grafana, and alerts when the service uses its error budget too quickly.', chips: ['Prometheus', 'Grafana', 'SLOs'], art: 'pipeline' },
+  { id: 'secure-config-pipeline', number: '03', eyebrow: 'SECURE DELIVERY', title: 'Secure configuration pipeline', text: 'Kubernetes manifests checked in pull requests with schema validation, Checkov security scans, and Conftest policies for non-root containers and resource limits.', chips: ['GitHub Actions', 'Checkov', 'Conftest'], art: 'terraform' },
 ];
 
 function ProjectArt({ kind }: { kind: string }) {

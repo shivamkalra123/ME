@@ -19,10 +19,9 @@ export const portfolio = {
 };
 
 export const projects = [
-  { id: 'ghes-upgrades', name: 'GitHub Enterprise Server upgrades', category: 'GitHub Enterprise / Migration', summary: 'Potential case study. Add the environment, upgrade path, role, and verified outcome.', technologies: ['GitHub Enterprise Server', 'Migration'] },
-  { id: 'actions-automation', name: 'GitHub Actions automation', category: 'CI/CD / Automation', summary: 'Potential case study. Add the workflow problem, implementation, and verified outcome.', technologies: ['GitHub Actions', 'CI/CD'] },
-  { id: 'aws-docker', name: 'AWS & Docker deployments', category: 'Cloud / Containers', summary: 'Potential case study. Add the deployment architecture and confirmed contribution.', technologies: ['AWS', 'Docker'] },
-  { id: 'terraform-identity', name: 'Terraform & identity integrations', category: 'Infrastructure / Identity', summary: 'Potential case study. Add scope, SAML or SCIM details, and verified results.', technologies: ['Terraform', 'SAML', 'SCIM'] },
+  { id: 'local-kubernetes-platform', name: 'Local Kubernetes platform', category: 'Kubernetes / Delivery', summary: 'A web app and Orders API deployed to Kind with Docker and Helm. Two API pods run behind a Kubernetes Service with health checks, rolling updates, resource limits, and non-root container security.', technologies: ['Docker', 'Kind', 'Helm', 'Kubernetes'] },
+  { id: 'observability-slo-stack', name: 'Observability and SLO stack', category: 'Observability / Reliability', summary: 'A local stack with Prometheus metrics, Grafana provisioning, and an error-budget burn-rate alert for an instrumented API.', technologies: ['Prometheus', 'Grafana', 'SLOs'] },
+  { id: 'secure-config-pipeline', name: 'Secure configuration pipeline', category: 'Security / CI', summary: 'Kubernetes manifests validated in pull requests with schema checks, Checkov scans, and Conftest policies for non-root containers and resource limits.', technologies: ['GitHub Actions', 'Checkov', 'Conftest'] },
 ];
 
 export const experience = [
